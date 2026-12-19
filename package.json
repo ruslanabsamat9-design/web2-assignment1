@@ -1,0 +1,14 @@
+
+{
+  "name": "library",
+  "version": "1.0.0",
+  "description": "Books REST API using pure Node.js",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "type": "commonjs"
+}
