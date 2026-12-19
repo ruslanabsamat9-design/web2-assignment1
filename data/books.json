@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1a2b3c4d-0001-4000-8000-000000000001",
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "year": 2008,
+    "isRead": true,
+    "createdAt": "2026-12-18T10:00:00.000Z",
+    "updatedAt": "2026-12-18T10:00:00.000Z"
+  },
+  {
+    "id": "1a2b3c4d-0002-4000-8000-000000000002",
+    "title": "The Pragmatic Programmer",
+    "author": "Andrew Hunt",
+    "year": 1999,
+    "isRead": true,
+    "createdAt": "2026-12-18T10:05:00.000Z",
+    "updatedAt": "2026-12-18T10:05:00.000Z"
+  },
+  {
+    "id": "1a2b3c4d-0003-4000-8000-000000000003",
+    "title": "Introduction to Algorithms",
+    "author": "Thomas H. Cormen",
+    "year": 2009,
+    "isRead": false,
+    "createdAt": "2026-12-18T10:10:00.000Z",
+    "updatedAt": "2026-12-18T10:10:00.000Z"
+  },
+  {
+    "id": "1a2b3c4d-0004-4000-8000-000000000004",
+    "title": "Design Patterns",
+    "author": "Erich Gamma",
+    "year": 1994,
+    "isRead": false,
+    "createdAt": "2026-12-18T10:15:00.000Z",
+    "updatedAt": "2026-12-18T10:15:00.000Z"
+  },
+  {
+    "id": "1a2b3c4d-0005-4000-8000-000000000005",
+    "title": "You Don't Know JS",
+    "author": "Kyle Simpson",
+    "year": 2015,
+    "isRead": true,
+    "createdAt": "2026-12-18T10:20:00.000Z",
+    "updatedAt": "2026-12-18T10:20:00.000Z"
+  }
+]
